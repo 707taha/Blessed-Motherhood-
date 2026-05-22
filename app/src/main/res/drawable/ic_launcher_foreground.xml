@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Cradling Crescent Moon drawing representing peaceful protective motherly care -->
+    <path
+        android:fillColor="#587265"
+        android:pathData="M 54,26 A 28,28 0 1,0 82,54 A 28,28 0 0,1 54,26" />
+    <!-- Glowing cradle star cozying up inside representing the precious child -->
+    <path
+        android:fillColor="#D89292"
+        android:pathData="M 64,44 L 66,49 L 71,49 L 67,52 L 69,57 L 64,54 L 59,57 L 61,52 L 57,49 L 62,49 Z" />
+</vector>

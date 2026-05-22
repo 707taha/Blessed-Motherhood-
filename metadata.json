@@ -1,0 +1,6 @@
+{
+  "name": "Blessed Motherhood",
+  "description": "Islamic pregnancy wellness companion and maternal care system",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
